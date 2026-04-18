@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Model artifacts (can be regenerated)
+output/
+*.pkl
+
+# Docker artifacts (use Docker Hub instead)
+*.tar
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+.env
+
+# Jupyter
+.ipynb_checkpoints/
